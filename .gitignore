@@ -1,0 +1,5 @@
+*.pt
+*.tar.gz
+clips/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,127 @@
+{
+ "Urdu": {
+  "all": {
+   "words": 300,
+   "words_wrong_%": 95.0,
+   "PER_%": 45.5,
+   "PER_token_weighted_%": 49.0,
+   "error_types": {
+    "wrong sound": 288,
+    "missing short vowel": 162,
+    "missing consonant": 32,
+    "missing vowel": 23,
+    "extra sound": 19
+   },
+   "top_confusions": [
+    "ə->- x108",
+    "ɪ->- x41",
+    "ɑː->ʔ x34",
+    "eː->ɛː x29",
+    "iː->j x18",
+    "iː->ɛː x18",
+    "ɑː->- x18",
+    "ɑː->ɑ x16",
+    "ʊ->- x13",
+    "n->ŋ x12",
+    "h->- x10",
+    "n->ɳ x10"
+   ]
+  },
+  "marked_one_by_one": {
+   "words": 128,
+   "words_wrong_%": 91.4,
+   "PER_%": 46.4,
+   "PER_token_weighted_%": 50.4,
+   "error_types": {
+    "wrong sound": 116,
+    "missing short vowel": 55,
+    "missing consonant": 13,
+    "extra sound": 7,
+    "missing vowel": 6
+   },
+   "top_confusions": [
+    "ə->- x34",
+    "eː->ɛː x17",
+    "ɪ->- x15",
+    "iː->j x9",
+    "ɑː->ʔ x8",
+    "oː->ɔː x7",
+    "ɑː->ɑ x7",
+    "h->- x6",
+    "ʊ->- x6",
+    "j->iː x4",
+    "iː->ɛː x4",
+    "ɑː->- x4"
+   ]
+  },
+  "excluded_unsure": 0,
+  "lenient": {
+   "words": 300,
+   "lenient_words_wrong_%": 86.7,
+   "lenient_PER_%": 40.5
+  }
+ },
+ "Pashto": {
+  "all": {
+   "words": 197,
+   "words_wrong_%": 65.0,
+   "PER_%": 23.6,
+   "PER_token_weighted_%": 26.6,
+   "error_types": {
+    "wrong sound": 147,
+    "missing short vowel": 17,
+    "extra sound": 13,
+    "missing vowel": 4,
+    "missing consonant": 2
+   },
+   "top_confusions": [
+    "ə->a x57",
+    "i->iː x21",
+    "ə->- x17",
+    "-->a x11",
+    "e->iː x6",
+    "u->uː x6",
+    "z->d͡z x5",
+    "o->uː x5",
+    "u->o x4",
+    "i->e x4",
+    "a->- x3",
+    "s->t͡s x3"
+   ]
+  },
+  "marked_one_by_one": {
+   "words": 101,
+   "words_wrong_%": 62.4,
+   "PER_%": 26.3,
+   "PER_token_weighted_%": 27.9,
+   "error_types": {
+    "wrong sound": 70,
+    "missing short vowel": 9,
+    "extra sound": 6,
+    "missing vowel": 2,
+    "missing consonant": 1
+   },
+   "top_confusions": [
+    "ə->a x26",
+    "i->iː x14",
+    "ə->- x9",
+    "-->a x5",
+    "z->d͡z x4",
+    "a->- x2",
+    "w->o x2",
+    "s->t͡s x2",
+    "a->ə x2",
+    "u->o x2",
+    "o->uː x2",
+    "ɡ->ʝ x2"
+   ]
+  },
+  "excluded_unsure": 3,
+  "lenient": {
+   "words": 197,
+   "lenient_words_wrong_%": 50.8,
+   "lenient_PER_%": 18.0
+  }
+ },
+ "lenient_rules": "vowel length ignored; Urdu e/ɛ, a/ɑ, o/ɔ merged; Pashto dialect pairs d͡z/z, t͡s/s, ʐ ʝ ʒ/ɡ, ʂ ç/x merged"
+}
