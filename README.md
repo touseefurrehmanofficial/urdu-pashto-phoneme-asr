@@ -54,7 +54,7 @@ the dataset. Get Common Voice 27.0 Urdu from the Mozilla Data Collective and FLE
 
 ## Next steps
 
-1. Score the same 1-hour model against LanguageNet and against checked pronunciations on the same words.
+1. Evaluate the same 1-hour model on the same test utterances with LanguageNet and with checked pronunciations, restricted to words in the checked list.
 2. Beam-16 decoding and repeated seeds; the full 8.38 h official train split; the speaker-disjoint custom test set.
 3. A Pashto baseline after the Pashto lexicon audit is reviewed.
 4. P2G for WER, then JSA-SPG with a small set of checked phoneme labels.
